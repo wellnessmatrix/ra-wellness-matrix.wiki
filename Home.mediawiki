@@ -4,41 +4,41 @@ Welcome to the ra-wellness-matrix wiki!
 |-
 ! Diet Optimization !! Exercise !! Stress Reduction !! Holistic Treatment !! Sleep Optimization !! Supplementation !! Gut Health !! Medication !! Diagnostic Testing !! Environmental Optimization !! Emotional Balance
 |-
-| [[Sugar]]      || Strength Training      || Sleep || Acupressure || Light || Detoxification || Remove || NSAIDs || CBC || Reduce Toxins || Have Fun
+| [[Sugar]]      || [[Strength Training]]      || [[Sleep]] || [[Acupressure]] || [[Light]] || [[Detoxification]] || [[Remove]] || [[NSAIDs]] || [[CBC]] || [[Reduce Toxins]] || [[Have Fun]]
 |-
-| Grains || Range of Motion Exercises || Exercise ||Chiropractic || Schedule || Immune Support || Replace || Steroids || CMP || Allergies || Socialize
+| [[Grains]] || [[Range of Motion Exercises]] || [[Exercise]] || [[Chiropractic]] || [[Schedule]] || [[Immune Support]] || [[Replace]] || [[Steroids]] || [[CMP]] || [[Allergies]] || [[Socialize]]
 |-
-| Legumes || Yoga || Yoga || Massage || Electronics || Nutritional Balance || Reinoculate || Biologics || Rheumatoid Factor || Food Sensitivities || Support Groups
+| [[Legumes]] || [[Yoga]] || [[Yoga]] || [[Massage]] || [[Electronics]] || [[Nutritional Balance]] || [[Reinoculate]] || [[Biologics]] || [[Rheumatoid Factor]] || [[Food Sensitivities]] || [[Support Groups]]
 |-
-| Processed Foods || Sitting/Standing || Acupuncture || Acupuncture || Hormones || Gut Health || Repair || DMARDs || ANA || Sun Exposure || Counseling
+| [[Processed Foods]] || [[Sitting/Standing]] || [[Acupuncture]] || [[Acupuncture]] || [[Hormones]] || [[Gut Health]] || [[Repair]] || [[DMARDs]] || [[ANA]] || [[Sun Exposure]] || [[Counseling]]
 |-
-| Organic Foods || Low Intensity || EFT || EFT || Supplements || Antibiotic || Maintain || Antibiotics || ESR || GMOs || EFT
+| [[Organic Foods]] || [[Low Intensity]] || [[EFT]] || [[EFT]] || [[Supplements]] || [[Antibiotic]] || [[Maintain]] || [[Antibiotics]] || [[ESR]] || [[GMOs]] || [[EFT]]
 |-
-| Dairy || Moderate Intensity || Have Fun || Hypnosis || Medicines || Antifungal || null || Antifungal || Vitamin D || null || Biofeedback
+| [[Dairy]] || [[Moderate Intensity]] || [[Have Fun]] || [[Hypnosis]] || [[Medicines]] || [[Antifungal]] || null || [[Antifungal]] || [[Vitamin D]] || null || [[Biofeedback]]
 |-
-| Soy || Vigorous Intensity || Socialize || null || Temperature || Anti-inflammatory || null || Low Dose Naltrexone || Vectra Test || null || Sun light
+| [[Soy]] || [[Vigorous Intensity]] || [[Socialize]] || null || [[Temperature]] || [[Anti-inflammatory]] || null || [[Low Dose Naltrexone]] || [[Vectra Test]] || null || [[Sun light]]
 |-
-| Raw Foods || Highest Intensity || Work/Life Balance || null || Exercise || Hormone Balance || null || null || Nutritional Deficiencies || null || null
+| [[Raw Foods]] || [[Highest Intensity]] || [[Work/Life Balance]] || null || [[Exercise]] || [[Hormone Balance]] || null || null || [[Nutritional Deficiencies]] || null || null
 |-
-| Alcohol || Stretching || Anxiety || null || null || null || null || null || Hormone Levels || null || null
+| [[Alcohol]] || [[Stretching]] || [[Anxiety]] || null || null || null || null || null || [[Hormone Levels]] || null || null
 |-
-| Diversity || null || Meditation || null || null || null || null || null || Food Allergies || null || null
+| [[Diversity]] || null || [[Meditation]] || null || null || null || null || null || [[Food Allergies]] || null || null
 |-
-| Programs/Protocols || null || null || null || null || null || null || null || Food Sensitivities || null || null
+| [[Programs/Protocols]] || null || null || null || null || null || null || null || [[Food Sensitivities]] || null || null
 |-
-| null || null || null || null || null || null || null || null || Yeast Overgrowth || null || null
+| null || null || null || null || null || null || null || null || [[Yeast Overgrowth]] || null || null
 |-
-| null || null || null || null || null || null || null || null || Microbiome Diversity || null || null
+| null || null || null || null || null || null || null || null || [[Microbiome Diversity]] || null || null
 |-
-| null || null || null || null || null || null || null || null || Lyme Tests || null || null
+| null || null || null || null || null || null || null || null || [[Lyme Tests]] || null || null
 |-
-| null || null || null || null || null || null || null || null || Infections || null || null
+| null || null || null || null || null || null || null || null || [[Infections]] || null || null
 |-
-| null || null || null || null || null || null || null || null || Pathogenic Bacteria || null || null
+| null || null || null || null || null || null || null || null || [[Pathogenic Bacteria]] || null || null
 |-
-| null || null || null || null || null || null || null || null || Viruses || null || null
+| null || null || null || null || null || null || null || null || [[Viruses]] || null || null
 |-
-| null || null || null || null || null || null || null || null || Genetics || null || null
+| null || null || null || null || null || null || null || null || [[Genetics]] || null || null
 |-
-| null || null || null || null || null || null || null || null || Radiographic Imaging || null || null
+| null || null || null || null || null || null || null || null || [[Radiographic Imaging]] || null || null
 |}
