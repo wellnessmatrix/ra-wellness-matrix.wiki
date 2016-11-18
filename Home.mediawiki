@@ -4,7 +4,7 @@ Welcome to the ra-wellness-matrix wiki!
 |-
 ! Diet Optimization !! Exercise !! Stress Reduction !! Holistic Treatment !! Sleep Optimization !! Supplementation !! Gut Health !! Medication !! Diagnostic Testing !! Environmental Optimization !! Emotional Balance
 |-
-| Sugar      || Strength Training      || Sleep || Acupressure || Light || Detoxification || Remove || NSAIDs || CBC || Reduce Toxins || Have Fun
+| [[Sugar]]      || Strength Training      || Sleep || Acupressure || Light || Detoxification || Remove || NSAIDs || CBC || Reduce Toxins || Have Fun
 |-
 | Grains || Range of Motion Exercises || Exercise ||Chiropractic || Schedule || Immune Support || Replace || Steroids || CMP || Allergies || Socialize
 |-
